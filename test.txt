@@ -1,2 +1,4 @@
 Hello git.
 Hello world.
+Hello vscode.
+Hello code.
